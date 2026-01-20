@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: hsl(218, 23%, 16%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container {
+    width: 100%;
+    padding: 1rem;
+   
+}
+.card {
+    background-color: hsl(217, 19%, 24%);
+    max-width: 500px;
+    margin: auto;
+    padding: 2.5rem 2rem 4rem;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    
+    
+}
+.advice-id {
+    color: hsl(150, 100%, 66%);
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    margin-bottom: 2rem;
+}
+.advice-text {
+    color: hsl(193, 38%, 86%);
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+.divider img {
+    width: 100%;
+
+}
+button {
+    position: absolute;
+    left: 50%;
+    bottom: -30px;
+    transform: translateX(-50%);
+    background-color: hsl(150, 100%, 66%);
+    border: none;
+    border-radius: 50%;
+    padding: 1.2rem;
+    cursor: pointer;
+}
+button:hover {
+    box-shadow: 0 0 30px hsl(150, 100%, 66%);
+}
+button img {
+    width: 24px;
+}
+.attribution { 
+    font-size: 11px;
+    text-align: center;
+    padding-top: 50px;
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
